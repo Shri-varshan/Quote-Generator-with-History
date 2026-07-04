@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generator with History</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+    <main class="app-shell">
+        <section class="hero-card">
+            <h1>Quote Generator</h1>
+            <p>Fetch a random quote and save each one to your history.</p>
+            <button id="fetchQuoteButton">Get Random Quote</button>
+            <p id="statusMessage" class="status"></p>
+        </section>
+
+        <section class="quote-card" id="currentQuote">
+            <p class="empty-state">Click the button to load a quote.</p>
+        </section>
+
+        <section class="history-section">
+            <h2>Quote History</h2>
+            <div id="historyList" class="history-list"></div>
+        </section>
+    </main>
+    <script src="/static/app.js"></script>
+</body>
+</html>
